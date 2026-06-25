@@ -1,4 +1,4 @@
-# Nova Studio - AI Multi Generator
+# Multi_Gen Studio - AI Multi Generator
 
 ## 1. Project overview
 
