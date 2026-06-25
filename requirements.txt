@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+pydantic
+moviepy
+Pillow
+edge-tts
+huggingface_hub

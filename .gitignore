@@ -1,0 +1,6 @@
+.env
+venv/
+output/
+outputs/
+run.bat
+run.ps1
